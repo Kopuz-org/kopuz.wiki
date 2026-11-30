@@ -5,7 +5,7 @@ The longer guides for [Kopuz](https://github.com/Kopuz-org/kopuz) live here, so 
   - [Android](Android)
   - [Audio CDs](Audio-CDs)
   - [Where Kopuz Keeps Its Files](Where-Kopuz-Keeps-Its-Files)
-- Streaming services
+- [Streaming Services](Streaming-Services)
   - [YouTube Music](YouTube-Music)
   - [SoundCloud](SoundCloud)
   - [Spotify](Spotify)
