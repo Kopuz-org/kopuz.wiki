@@ -78,10 +78,10 @@ kopuz and stamps its version into it, and the release attaches a source tarball
 with the submodules, which the AUR source packages and the Nix packages build
 from.
 
-To cut a release, run `just bump-version <version> "<release notes>"`. It moves
-both apps to their latest master, pins flake.lock to the same commits and bumps
-the version everywhere, all staged. Commit it as "various: bump the version to
-<version>", then tag that commit.
+kopuz follows the apps on its own: every hour, and before every nightly, the
+Sync apps workflow moves both submodules (and flake.lock) to their latest master
+once they build against kopuz. A nightly therefore always has the current apps,
+and a release ships whatever they were when you bumped the version.
 
 ## Developing Kopuz
 
