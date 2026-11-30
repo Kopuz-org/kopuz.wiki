@@ -78,6 +78,11 @@ kopuz and stamps its version into it, and the release attaches a source tarball
 with the submodules, which the AUR source packages and the Nix packages build
 from.
 
+To cut a release, run `just bump-version <version> "<release notes>"`. It moves
+both apps to their latest master, pins flake.lock to the same commits and bumps
+the version everywhere, all staged. Commit it as "various: bump the version to
+<version>", then tag that commit.
+
 ## Developing Kopuz
 
 Clone the repository with its submodules and start the legacy app on a debug
